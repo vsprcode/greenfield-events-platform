@@ -23,6 +23,11 @@
 # misc
 .DS_Store
 *.pem
+/storage/*.sqlite
+/storage/*.sqlite-shm
+/storage/*.sqlite-wal
+/storage/branding/
+/storage/backups/
 
 # debug
 npm-debug.log*
